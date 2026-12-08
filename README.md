@@ -211,3 +211,11 @@ All routes are also web pages under `/classes/live`. Every route needs a logged-
 | POST | `/api/classes/live/:id/join` | Student | Join a live class: records attendance (`201`, or `200` if already recorded) and returns `joinUrl`, the personal room link |
 | GET | `/api/classes/live/:id/room` | Student / Tutor | A personal room link (`joinUrl`) for the tutor, or for a student who has joined |
 | POST | `/api/classes/live/:id/end` | Tutor | End the class; the Digital Samba room is deleted |
+
+## Design mockups
+
+Figma mockups from the CSE471 course project for the group-batch feature: batches with a waitlist, batch management, and a live class room with attendance. The names are placeholders.
+
+| Batches and waitlist | Batch details | Live class |
+|---|---|---|
+| ![Batches](docs/design/batches.png) | ![Batch details](docs/design/batch-details.png) | ![Live class](docs/design/live-class.png) |
